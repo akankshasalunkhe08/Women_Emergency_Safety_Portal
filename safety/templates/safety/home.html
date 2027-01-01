@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Women Safety Portal</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #faf7ff;
+        }
+
+        header {
+            background: #713b91;
+            color: white;
+            text-align: center;
+            padding: 25px 10px;
+        }
+
+        nav {
+            background: #51256c;
+            padding: 17px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-size: 15px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero h1 {
+            color: #713b91;
+            font-size: 38px;
+        }
+
+        .hero p {
+            color: #555;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #713b91;
+            color: white;
+            padding: 13px 25px;
+            text-decoration: none;
+            border-radius: 7px;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            background: #51256c;
+        }
+
+        footer {
+            background: #51256c;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Women Emergency Contact and Safety Portal</h2>
+    </header>
+
+    <nav>
+        <a href="{% url 'home' %}">Home</a>
+        <a href="{% url 'register' %}">Register</a>
+        <a href="{% url 'login' %}">Login</a>
+        <a href="{% url 'dashboard' %}">Dashboard</a>
+        <a href="#">Emergency Contacts</a>
+        <a href="#">Safety Tips</a>
+        <a href="#">About Us</a>
+    </nav>
+
+    <section class="hero">
+
+        <h1>Your Safety, Our Priority</h1>
+
+        <p>
+            Welcome to Women Emergency Contact
+            and Safety Portal.
+        </p>
+
+        <p>
+            Manage your emergency contacts and
+            access important safety information
+            through one platform.
+        </p>
+
+        <a href="{% url 'login' %}" class="btn">
+            Explore Safety Services
+        </a>
+
+    </section>
+
+    <footer>
+        <p>© 2027 Women Safety Portal</p>
+    </footer>
+
+</body>
+</html>

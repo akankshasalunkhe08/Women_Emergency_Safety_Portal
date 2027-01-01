@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Emergency Contacts</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #faf7ff;
+            margin: 0;
+        }
+
+        header {
+            background: #713b91;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 85%;
+            margin: 30px auto;
+        }
+
+        .contact {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ddd;
+        }
+
+        h2 {
+            color: #713b91;
+        }
+
+        a {
+            color: #713b91;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>My Emergency Contacts</h2>
+    </header>
+
+    <div class="container">
+
+        {% for contact in contacts %}
+
+            <div class="contact">
+
+                <h3>{{ contact.contact_name }}</h3>
+
+                <p>
+                    <b>Relationship:</b>
+                    {{ contact.relationship }}
+                </p>
+
+                <p>
+                    <b>Phone:</b>
+                    {{ contact.phone_number }}
+                </p>
+
+                <p>
+                    <b>Email:</b>
+                    {{ contact.email|default:"Not provided" }}
+                </p>
+
+            </div>
+
+        {% empty %}
+
+            <p>No emergency contacts added yet.</p>
+
+        {% endfor %}
+
+        <a href="{% url 'dashboard' %}">
+            Back to Dashboard
+        </a>
+
+    </div>
+
+</body>
+</html>
